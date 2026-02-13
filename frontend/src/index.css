@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* ===== TEXT ===== */
+  --color-primary-text: #000000;
+  --color-secondary-text: #737373;
+  --color-muted-text: #8e8e8e;
+  --color-light-text: #ffffff;
+  --color-link: #00376b;
+
+  /* ===== BACKGROUNDS ===== */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #fafafa;
+  --color-bg-hover: rgba(0, 0, 0, 0.05);
+  --color-bg-active: rgba(0, 0, 0, 0.08);
+  --color-hover: rgba(202, 202, 202, 0.107);
+  --color-bg-search: rgb(243, 245, 247);
+
+  /* ===== BORDERS ===== */
+  --color-separator: #dbdbdb;
+  --color-border-light: #efefef;
+  --color-border-input: #dbdbdb;
+
+  /* ===== BUTTONS ===== */
+  --color-primary-button: #0095f6;
+  --color-primary-button-hover: #1877f2;
+  --color-primary-button-text: #ffffff;
+
+  --color-secondary-button: #efefef;
+  --color-secondary-button-hover: #dbdbdb;
+  --color-secondary-button-text: #000000;
+
+  /* ===== STATUS ===== */
+  --color-error: #ed4956;
+  --color-success: #2ecc71;
+  --color-warning: #f7b928;
+
+  /* ===== ICONS ===== */
+  --color-icon-primary: #000000;
+  --color-icon-secondary: #8e8e8e;
+  --color-icon-active: #ed4956;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+
+a {
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+@keyframes pulseDot {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}

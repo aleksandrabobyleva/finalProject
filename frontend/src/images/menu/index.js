@@ -1,0 +1,16 @@
+export { default as Logo } from "../logo.svg";
+export { default as Create } from "./create.svg";
+export { default as CreateFill } from "./create-fill.svg";
+export { default as Messages } from "./messages.svg";
+export { default as MessagesFill } from "./messages-fill.svg";
+export { default as Notifications } from "./notification.svg";
+export { default as NotificationsFill } from "./notification-fill.svg";
+export { default as Home } from "./home.svg";
+export { default as HomeFill } from "./home-fill.svg";
+export { default as Explore } from "./explore.svg";
+export { default as ExploreFill } from "./explore-fill.svg";
+export { default as Search } from "./search.svg";
+export { default as SearchFill } from "./search-fill.svg";
+export { default as Profile } from "./profile.png";
+export { default as Comment } from "./comment.svg";
+export { default as LogoIcon } from "./icon.png";
